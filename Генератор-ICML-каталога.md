@@ -26,7 +26,7 @@
 
 Все остальные объекты, используемые IcmlWriter для записи, являются вложенными в эти два.
 
-XmlData можно получить, обратившись к методу getXmlData класса IcmlDataManager
+### Публичные методы IcmlDataManager
 
 IcmlDataManager имеет следующие публичные методы:
 - **getXmlOffersBySingleProduct** - возвращает массив оферов XmlOffers для конкретного продукта
