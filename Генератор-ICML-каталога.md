@@ -8,9 +8,9 @@
 ## Последовательность работы генератора
 1. первым запускается файл export_run из `/bitrix/php_interface/retailcrm/export_run.php` 
    он собирает объект XmlSetup и отправляет в RetailCrmXml
-2. RetailCrmXml управляет работой двух классов:
-* IcmlDataManager - собирает данные для записи в icml.
-* IcmlWriter - записывает данные в icml (запись происходит через модуль php [XMLWriter](https://www.php.net/manual/ru/book.xmlwriter.php))
+2. Управляет генерацией  метод generateXml() класса RetailCrmXml. В нем вызываются методы двух классов:
+* IcmlDataManager - отвечает за сбор данных для записи в icml.
+* IcmlWriter - отвечает за саму запись данных в icml (запись происходит через модуль php [XMLWriter](https://www.php.net/manual/ru/book.xmlwriter.php))
 
 Для записи данных IcmlWriter использует два DTO объекта: 
 - XmlData, в котором лежит  шапка файла (название компании, название магазина) и категории 
