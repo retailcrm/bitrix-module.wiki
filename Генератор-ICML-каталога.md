@@ -10,3 +10,10 @@
 2. RetailCrmXml управляет работой двух классов:
 * IcmlDataManager - собирает данные для записи в icml.
 * IcmlWriter - записывает данные в icml (запись происходит через модуль php [XMLWriter](https://www.php.net/manual/ru/book.xmlwriter.php))
+
+Для записи данных IcmlWriter использует два DTO объекта: 
+- XmlData, в котором лежит  шапка файла (названеи компании, название магазина) и категории кроме
+- XmlOffer, в котором хранится информация по конкретному товару
+
+XmlData можно получить, обратившись методу getXmlData класса IcmlDataManager
+Метода для получения XmlOffer нет. Процесс записи офферов в файл инициализируется запуском метода writeOffersHandler класса IcmlDataManager
