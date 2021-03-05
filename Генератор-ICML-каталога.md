@@ -29,7 +29,6 @@
 XmlData можно получить, обратившись к методу getXmlData класса IcmlDataManager
 
 IcmlDataManager имеет следующие публичные методы:
-getXmlOffersBySingleProduct - возвращает массив оферов XmlOffers для конкретного продукта
-getXmlData - возвращает XmlData (данные для записи категорий и шапки сайта)
-getXmlOffersByProducts - возвращает массив XmlOffers для простых товаров, не имеющих торговых предложений
-getXmlOffersPart - Возвращает страницу (массив XmlOffer) с товарами или торговыми предложениями (в зависимости от параметра $param)
+- **getXmlOffersBySingleProduct** - возвращает массив оферов XmlOffers для конкретного продукта
+- **getXmlData** - возвращает XmlData (данные для записи категорий и шапки сайта)
+- **getXmlOffersPart** - Возвращает страницу (массив XmlOffer) с товарами или торговыми предложениями (в зависимости от параметра $param)
