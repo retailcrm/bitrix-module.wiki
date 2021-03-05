@@ -3,6 +3,7 @@
 * Xml файл каталога и файл логов сохраняется в `/bitrix/catalog_export`
 * Логику экспорта запускает `/bitrix/php_interface/retailcrm/export_run.php`
 * Формат файла, согласно которому генерируется icml описан в [документации](https://docs.retailcrm.ru/Developers/modules/ICML)
+* Периодичность синхронизации и другие сведения по работе модуля можно прочитать в соответствующем [разделе](https://docs.retailcrm.ru/Users/Integration/SiteModules/1CBitrix/DataSyncFrequency1CBitrix) документации
 
 ## Последовательность работы генератора
 1. первым запускается файл export_run из `/bitrix/php_interface/retailcrm/export_run.php` 
