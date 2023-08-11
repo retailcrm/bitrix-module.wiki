@@ -1,1 +1,2 @@
-Welcome to the bitrix-module wiki!
+
+* [Кастомизация интеграционного плагина](https://github.com/retailcrm/bitrix-module/wiki/Кастомизация-интеграционного-плагина)
